@@ -1,0 +1,45 @@
+CSAT ANALYTICS (PRDA-02): WRITTEN INSIGHTS
+Data: 32,941 customer service calls, October 2020. CSAT score of 0 treated as 'no survey answer' (assumption).
+
+KEY INSIGHTS
+
+1. Call volume is steady all month
+   - Calls average 1,098 per day (1 to 30 October), ranging only from 1,045 (7 Oct) to 1,170 (21 Oct). There is no weekday pattern: the average per weekday stays between 1,074 and 1,114. Thursday and Friday look busier in total only because October 2020 had five of each. The 31 October record count is just 1, which looks like an incomplete extract, so it is left out of the averages.
+
+2. Billing questions drive most of the workload
+   - Billing questions are 71.2% of all calls (23,462). Payments (14.4%, 4,749) and Service Outage (14.4%, 4,730) are about equal and far smaller.
+
+3. Reason decides the channel
+   - All 4,749 Payments calls arrive through the Call-Center, which makes Payments 45% of Call-Center volume. Service Outage calls never use the Call-Center: they come through Chatbot (50%), Email (33%) and Web (17%). Billing questions are split evenly across the four channels (about 25% each). Overall: Call-Center 32.3%, Chatbot 25.1%, Email 22.7%, Web 20.0%.
+
+4. Demand is concentrated in a few states and two call centers
+   - The data covers 51 states (including DC). California (3,631), Texas (3,572) and Florida (2,834) together make up 30.5% of calls; adding New York and Virginia brings it to 39.4%. Los Angeles (41.7%) and Baltimore (33.4%) handle 75.1% of calls, versus Chicago 16.5% and Denver 8.4%.
+
+5. Most calls meet the response-time target, but the labels need confirming
+   - 62.6% of calls are Within SLA, 24.7% Below SLA and 12.7% Above SLA. The data does not say which of Below or Above is the slower group, so confirm the definitions with the business before drawing conclusions. CSAT is the same in all three groups (5.53, 5.56, 5.62).
+
+6. Only about a third of calls have a CSAT score
+   - 20,670 calls (62.7%) have a CSAT score of 0, and only 12,271 calls (37.3%) have a score from 1 to 10. Assumption: a 0 means the customer did not answer the survey, so these calls are excluded from average CSAT. The share with a score is the same (36% to 38%) in every channel, reason, response-time group and sentiment group, so the missing scores do not look biased. The data owner should confirm what 0 means.
+
+7. Average satisfaction is middling
+   - Among calls with a score, average CSAT is 5.55 out of 10 (median 5). 34.8% of scores are 4 or lower and 23.8% are 8 or higher.
+
+8. Sentiment is by far the strongest driver of CSAT
+   - Average CSAT rises steadily with sentiment: Very Negative 2.46, Negative 4.53, Neutral 6.47, Positive 7.99, Very Positive 9.49 (rank correlation 0.89, p < 0.001). Over half of all calls (51.9%) have negative or very negative sentiment, against 21.5% positive.
+
+9. Channel, reason, call center, state and call length barely change CSAT
+   - Average CSAT stays between 5.48 and 5.63 across channels, reasons, response-time groups and call centers. Differences by reason, response time, call center and state are not statistically significant (p between 0.2 and 0.5). Channel is borderline (p = 0.045) but the gap is only about 0.13 points. Call duration (evenly spread from 5 to 45 minutes, average 25.0) has no link to CSAT (correlation -0.01, p = 0.26). Negative sentiment is also about 52% in every channel, reason, call center and response-time group, so it is a company-wide pattern, not one weak spot.
+
+RECOMMENDATIONS FOR THE COMPANY
+
+1. Cut billing contacts at the source: Billing is 71% of calls. Simplify bills, add clear explanations and self-service answers, and track billing call volume as a main KPI.
+
+2. Add a digital way to pay: Every Payments call goes to the Call-Center and makes up 45% of its volume. A chatbot or web payment option would free agent time.
+
+3. Work on sentiment, not speed: Sentiment explains CSAT, while channel, response time and call length do not. Train agents in de-escalation and empathy, and look at why 52% of calls have negative sentiment.
+
+4. Raise survey coverage: Only 37% of calls have a score. Offer the survey on every channel and record non-responses separately from real scores.
+
+5. Review call-center and state load: Los Angeles and Baltimore take 75% of calls and three states take 30%. Check staffing and coverage against this demand.
+
+6. Fix data quality: Confirm what a CSAT of 0 means, define Below SLA and Above SLA, and re-check the single 31 October record.
